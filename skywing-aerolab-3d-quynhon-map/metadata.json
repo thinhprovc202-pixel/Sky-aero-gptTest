@@ -1,0 +1,6 @@
+{
+  "name": "SkyWing AeroLab 3D",
+  "description": "3D fixed-wing flight simulator with real-time aerodynamic physics: lift, induced drag, stall dynamics, ground effect, and 3D air vortices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
